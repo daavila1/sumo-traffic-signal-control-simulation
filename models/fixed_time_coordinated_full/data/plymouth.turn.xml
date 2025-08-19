@@ -1,0 +1,189 @@
+<edgeRelations>
+    <interval begin="0" end="3600">
+        <!-- barton -->
+        <!-- Eastbound -->
+        <edgeRelation from="p2" to="1#1" probability="0.1809"/>
+        <edgeRelation from="p2" to="p3" probability="0.8191"/>
+        <!-- Southbound -->
+        <edgeRelation from="-1#1" to="p3" probability="0.7300"/>
+        <edgeRelation from="-1#1" to="-p2" probability="0.2700"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p3" to="-p2" probability="0.6037"/>
+        <edgeRelation from="-p3" to="1#1" probability="0.3963"/>
+
+        <!-- murffin -->
+        <!-- Eastbound -->
+        <edgeRelation from="p6" to="-2#2" probability="0.0398"/>
+        <edgeRelation from="p6" to="p7" probability="0.9538"/>
+        <edgeRelation from="p6" to="2#3" probability="0.0064"/>
+        <!-- Northbound -->
+        <edgeRelation from="2#2" to="p7" probability="0.3497"/>
+        <edgeRelation from="2#2" to="2#3" probability="0.0552"/>
+        <edgeRelation from="2#2" to="-p6" probability="0.5951"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p7" to="-p6" probability="0.9275"/>
+        <edgeRelation from="-p7" to="2#3" probability="0.0245"/>
+        <edgeRelation from="-p7" to="-2#2" probability="0.0480"/>
+        <!-- Southbound -->
+        <edgeRelation from="-2#3" to="p7" probability="0.6032"/>
+        <edgeRelation from="-2#3" to="-2#2" probability="0.1111"/>
+        <edgeRelation from="-2#3" to="-p6" probability="0.2857"/>
+
+        <!-- traverwood intersection -->    
+        <!-- Eastbound -->
+        <edgeRelation from="p9" to="p10" probability="0.9411"/>
+        <edgeRelation from="p9" to="3#1" probability="0.0589"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p10" to="-p9" probability="0.9687"/>
+        <edgeRelation from="-p10" to="3#1" probability="0.0313"/>
+        <!-- Southbound -->
+        <edgeRelation from="-3#1" to="-p9" probability="0.6222"/>
+        <edgeRelation from="-3#1" to="p10" probability="0.3778"/>
+
+        <!-- nixon -->
+        <!-- Eastbound -->
+        <edgeRelation from="p11" to="p12" probability="0.7743"/>
+        <edgeRelation from="p11" to="4#3" probability="0.1930"/>
+        <edgeRelation from="p11" to="-4#2" probability="0.0327"/>
+        <!-- Northbound -->
+        <edgeRelation from="4#2" to="p12" probability="0.1897"/>
+        <edgeRelation from="4#2" to="4#3" probability="0.3621"/>
+        <edgeRelation from="4#2" to="-p11" probability="0.4482"/>
+        <!-- Southbound -->
+        <edgeRelation from="-4#3" to="-4#2" probability="0.0513"/>
+        <edgeRelation from="-4#3" to="-p11" probability="0.4231"/>
+        <edgeRelation from="-4#3" to="p12" probability="0.5256"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p12" to="-p11" probability="0.8800"/>
+        <edgeRelation from="-p12" to="-4#2" probability="0.0157"/>
+        <edgeRelation from="-p12" to="4#3" probability="0.1043"/>
+
+        <!-- huron -->
+        <!-- Eastbound -->
+        <edgeRelation from="p14" to="-5#22" probability="0.1760"/>
+        <edgeRelation from="p14" to="p15" probability="0.8122"/>
+        <edgeRelation from="p14" to="5#3" probability="0.0118"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p15" to="5#3" probability="0.13"/>
+        <edgeRelation from="-p15" to="-p14" probability="0.68"/>
+        <edgeRelation from="-p15" to="-5#22" probability="0.19"/>
+        <!-- Northbound -->
+        <edgeRelation from="5#2" to="5#3" probability="0.3434"/>
+        <edgeRelation from="5#2" to="p15" probability="0.3768"/>
+        <edgeRelation from="5#2" to="-p14" probability="0.2798"/>
+        <!-- Southbound -->
+        <edgeRelation from="-5#3" to="-5#22" probability="0.5255"/>
+        <edgeRelation from="-5#3" to="-p14" probability="0.0301"/>
+        <edgeRelation from="-5#3" to="p15" probability="0.4444"/>
+
+        <!-- green -->
+        <!-- Eastbound -->
+        <edgeRelation from="p17" to="-6#2" probability="0.0448"/>
+        <edgeRelation from="p17" to="p18" probability="0.9055"/>
+        <edgeRelation from="p17" to="6#3" probability="0.0497"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p18" to="-p17" probability="0.7077"/>
+        <edgeRelation from="-p18" to="6#3" probability="0.2239"/>
+        <edgeRelation from="-p18" to="-6#2" probability="0.0683"/>
+        <!-- Northbound -->
+        <edgeRelation from="6#2" to="p18" probability="0.5222"/>
+        <edgeRelation from="6#2" to="6#3" probability="0.2518"/>
+        <edgeRelation from="6#2" to="-p17" probability="0.2260"/>
+        <!-- Southbound -->
+        <edgeRelation from="-6#3" to="-6#2" probability="0.1503"/>
+        <edgeRelation from="-6#3" to="-p17" probability="0.1333"/>
+        <edgeRelation from="-6#3" to="p18" probability="0.7163"/>
+
+        <!-- 23RampW -->
+        <!-- Southbound -->
+        <edgeRelation from="-7#22" to="-7#1" probability="0.0235"/>
+        <edgeRelation from="-7#22" to="p21" probability="0.3112"/>
+        <edgeRelation from="-7#22" to="-p20" probability="0.6654"/>
+
+        <!-- Northbound -->
+        <edgeRelation from="7#1" to="7#2" probability="0.1209"/>
+        <edgeRelation from="7#1" to="p21" probability="0.5385"/>
+        <edgeRelation from="7#1" to="-p20" probability="0.3407"/>
+
+        <!-- Eastbound -->
+        <edgeRelation from="p20" to="-7#1" probability="0.0201"/>
+        <edgeRelation from="p20" to="p21" probability="0.9799"/>
+        <!-- No left turn -->
+        <!-- Westbound -->
+        <edgeRelation from="-p21" to="7#2" probability="0.2835"/>
+        <edgeRelation from="-p21" to="-p20" probability="0.7115"/>
+        <edgeRelation from="-p21" to="-7#1" probability="0.0050"/>
+
+        <!-- 23RampE -->
+        <!-- Northbound -->
+        <edgeRelation from="8#11" to="p24" probability="0.3339"/>
+        <edgeRelation from="8#11" to="-p23" probability="0.6661"/>
+        <!-- Westbound -->
+            <!-- Right turn-RAMP -->
+        <edgeRelation from="-p25*" to="-p24" probability="0.6604"/>
+            <!-- Trough movement -->
+        <edgeRelation from="-p25*" to="8#2" probability="0.3396"/>
+            <!-- Vehicles that don't turn right before the intersecition has no other option than a through movement  -->
+        <edgeRelation from="-p24" to="-p23" probability="1"/>
+        <!-- Eastbound -->
+        <edgeRelation from="p23" to="p24" probability="0.4911"/>
+        <edgeRelation from="p23" to="-8#1" probability="0.5089"/>
+
+        <!-- earhart -->
+        <!-- Eastbound -->
+        <edgeRelation from="p27" to="p28" probability="0.7370"/>
+        <edgeRelation from="p27" to="-9#2" probability="0.0344"/>
+        <edgeRelation from="p27" to="9#3" probability="0.2286"/>
+        <!-- Northbound -->
+        <edgeRelation from="9#21" to="p28" probability="0.2595"/>
+        <edgeRelation from="9#21" to="9#3" probability="0.1730"/>
+        <edgeRelation from="9#22" to="-p27" probability="0.5675"/>
+        <!-- Southbound -->
+        <edgeRelation from="-9#31" to="-9#2" probability="0.1617"/>
+        <edgeRelation from="-9#31" to="-p27" probability="0.7161"/>
+        <edgeRelation from="-9#31" to="p28" probability="0.1223"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p28" to="-p27" probability="0.7886"/>
+        <edgeRelation from="-p28" to="9#3" probability="0.0468"/>
+        <edgeRelation from="-p28" to="-9#2" probability="0.1646"/>
+
+        <!-- whitehall -->
+        <!-- Eastbound -->
+        <edgeRelation from="p30" to="p31" probability="0.9711"/>
+        <edgeRelation from="p30" to="-10#2" probability="0.0129"/>
+        <edgeRelation from="p30" to="10#3" probability="0.0161"/>
+        <!-- Northbound -->
+        <edgeRelation from="10#2" to="p31" probability="0.5180"/>
+        <edgeRelation from="10#2" to="10#3" probability="0.0072"/>
+        <edgeRelation from="10#2" to="-p30" probability="0.4748"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p31" to="10#3" probability="0.0704"/>
+        <edgeRelation from="-p31" to="-p30" probability="0.8920"/>
+        <edgeRelation from="-p31" to="-10#2" probability="0.0376"/>
+        <!-- Southbound -->
+        <edgeRelation from="-10#3" to="-10#2" probability="0.0124"/>
+        <edgeRelation from="-10#3" to="-p30" probability="0.3817"/>
+        <edgeRelation from="-10#3" to="p31" probability="0.6068"/>
+
+        <!-- dixboro -->
+        <!-- Eastbound -->
+        <edgeRelation from="p33" to="-11#2" probability="0.2013"/>
+        <edgeRelation from="p33" to="p34" probability="0.6124"/>
+        <edgeRelation from="p33" to="11#3" probability="0.1863"/>
+        <!-- Northbound -->
+        <edgeRelation from="11#2" to="p34" probability="0.4202"/>
+        <edgeRelation from="11#2" to="-p33" probability="0.1176"/>
+        <edgeRelation from="11#2" to="11#3" probability="0.4622"/>
+        <!-- Westbound -->
+        <edgeRelation from="-p34" to="11#3" probability="0.0987"/>
+        <edgeRelation from="-p34" to="-p33" probability="0.5923"/>
+        <edgeRelation from="-p34" to="-11#2" probability="0.3090"/>
+        <!-- Southbound -->
+        <edgeRelation from="-11#3" to="-p33" probability="0.2669"/>
+        <edgeRelation from="-11#3" to="-11#2" probability="0.4661"/>
+        <edgeRelation from="-11#3" to="p34" probability="0.2669"/>
+    </interval>
+    <turns>
+        <sink edges="-p1 1#2 2#4 -2#1 3#2 4#4 -4#1 5#4 -5#1 6#4 -6#1 7#2 -7#1 -8#1 8#2 9#4 -9#1 10#4 -10#1 11#4 -11#1 p35"/>
+    </turns>
+</edgeRelations>

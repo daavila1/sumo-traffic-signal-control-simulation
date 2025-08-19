@@ -1,0 +1,36 @@
+<routes>
+    <interval begin="0" end="3600">
+        <!-- barton -->
+        <flow id="10" from="-1#2" probability="0.0556" departLane="random" />
+        <flow id="11" from="p1" probability="0.2381" departLane="random" />
+        <!-- murffin -->
+        <flow id="20" from="-2#4" probability="0.0175" departLane="random" />
+        <flow id="21" from="2#1" probability="0.0906" departLane="random" />
+        <!-- traverWood -->
+        <flow id="30" from="-3#2" probability="0.0500" departLane="random" />
+        <!-- nixon -->
+        <flow id="40" from="-4#4" probability="0.1083" departLane="random" />
+        <flow id="41" from="4#1" probability="0.0483" departLane="random" />
+        <!-- huron -->
+        <flow id="50" from="-5#4" probability="0.1200" departLane="random" />
+        <flow id="51" from="5#1" probability="0.2492" departLane="random" />
+        <!-- green -->
+        <flow id="60" from="-6#4" probability="0.2125" departLane="random" />
+        <flow id="61" from="6#1" probability="0.1941" departLane="random" /> 
+        <!-- 23RampW -->
+        <flow id="70" from="-7#2" probability="0.1419" departLane="random" />
+        <flow id="71" from="7#1" probability="0.0252" departLane="random" />
+        <!-- 23RampE -->
+        <flow id="80" from="8#1" probability="0.1705" departLane="random" />
+        <!-- earhart -->
+        <flow id="90" from="-9#4" probability="0.2680" departLane="random" />
+        <flow id="91" from="9#1" probability="0.1606" departLane="random" />
+        <!-- whitehall -->
+        <flow id="100" from="-10#4" probability="0.0669" departLane="random" />
+        <flow id="101" from="10#1" probability="0.0386" departLane="random" />
+        <!-- dixboro -->
+        <flow id="110" from="-11#4" probability="0.0697" departLane="random" />
+        <flow id="112" from="11#1" probability="0.1652" departLane="random" />
+        <flow id="113" from="-p35" probability="0.1294" departLane="random" />
+    </interval>
+</routes>
