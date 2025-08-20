@@ -10,7 +10,7 @@ This project develops and calibrates a microscopic traffic simulation in SUMO (S
 The model was calibrated against observed traffic volumes using the GEH statistic, achieving >85% of movements with GEH < 5, ensuring high fidelity between simulated and real-world traffic behavior.
 
 
-## 📃Methods
+## 📃Methodology
 
 ### Corridor Geometry Development
 The Plymouth Road corridor network was developed using **OpenStreetMap (OSM)** data and converted to a SUMO-compatible network with the `osmWebWizzard.py` script. The initial network was refined by:
